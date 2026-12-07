@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support</title>
+    <link rel="stylesheet" href="../CSS/fonts.css">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/support.css">
+</head>
+
+<body>
+    <header id="navbar">
+        <nav class="navbar">
+            <div class="navbar-logo">Doctor Profile</div>
+
+            <div class="navbar-links">
+                <a href="index.html" class="navbar-link">Dashboard</a>
+                <a href="profile.html" class="navbar-link">Profile</a>
+                <a href="support.html" class="navbar-link active">Support</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-container">
+        <!-- Support Header -->
+        <section class="support-header">
+            <h1>How Can We Help You?</h1>
+            <p>
+                We're here to help you with any questions or technical issues.
+                Feel free to contact our support team.
+            </p>
+        </section>
+
+        <!-- Contact Information -->
+        <section class="contact-cards">
+            <div class="contact-card">
+                <h3>Email Support</h3>
+                <p>support@doctorportal.com</p>
+            </div>
+
+            <div class="contact-card">
+                <h3>Phone Support</h3>
+                <p>+20 100 000 0000</p>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="support-section">
+            <div class="section-header">
+                <div>
+                    <h2>Send Us a Message</h2>
+                    <p>Describe your question or problem and we'll assist you.</p>
+                </div>
+            </div>
+
+            <form id="support-form">
+                <div class="support-form-grid">
+                    <div class="form-item">
+                        <label for="support-name">Your Name</label>
+                        <input
+                            type="text"
+                            id="support-name"
+                            placeholder="Enter your name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-item">
+                        <label for="support-email">Email Address</label>
+                        <input
+                            type="email"
+                            id="support-email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-item full-width">
+                        <label for="support-subject">Subject</label>
+                        <select id="support-subject" required>
+                            <option value="" disabled selected>Select a subject</option>
+                            <option value="technical">Technical Issue</option>
+                            <option value="account">Account Problem</option>
+                            <option value="appointments">Appointments</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-item full-width">
+                        <label for="support-message">Message</label>
+                        <textarea
+                            id="support-message"
+                            rows="5"
+                            placeholder="Describe your issue..."
+                            required
+                        ></textarea>
+                    </div>
+
+                </div>
+
+                <button type="button" id="send-message-btn">
+                    Send Message
+                </button>
+            </form>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="support-section faq-section">
+            <div class="section-header">
+                <div>
+                    <h2>Frequently Asked Questions (FAQ)</h2>
+                    <p>Find answers to some common questions.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <h3>How can I update my profile?</h3>
+                <p>
+                    You can view your personal and professional information
+                    from the Profile page.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How can I manage appointments?</h3>
+                <p>
+                    You can review your upcoming and previous appointments
+                    from the Dashboard.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>What should I do if I forget my password?</h3>
+                <p>
+                    Please contact the support team for assistance with
+                    your account.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How can I contact the support team?</h3>
+                <p>
+                    You can reach us through the email address or phone
+                    number provided above.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <!-- I will take it from Mahmoud -->
+    </footer>
+
+</body>
+</html>

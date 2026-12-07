@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/fonts.css">
+    <link rel="stylesheet" href="../CSS/profile.css">
+    <link rel="stylesheet" href="../CSS/support.css">
+</head>
+
+<body>
+    <header id="navbar">
+        <nav class="navbar">
+            <div class="navbar-logo">Doctor Profile</div>
+
+            <div class="navbar-links">
+                <a href="index.html" class="navbar-link active">Dashboard</a>
+                <a href="profile.html" class="navbar-link">Profile</a>
+                <a href="support.html" class="navbar-link">Support</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-container">
+        <section class="doctor-header">
+            <div>
+                <p class="greetings">Welcome Back,</p>
+                <h1 class="doctor-name">Dr. John Doe</h1>
+                <p class="subtitle">Here's what's happening with your clinic today.</p>
+            </div>
+
+            <div class="current-date">
+                Tuesday, December 8, 2026
+            </div>
+        </section>
+
+        <section class="statistics-section">
+            <div class="statistics-card">
+                <h3>Total Patients</h3>
+                <p class="statistics-number" id="total-patients">120</p>
+            </div>
+
+            <div class="statistics-card">
+                <h3>Upcoming Appointments</h3>
+                <p class="statistics-number" id="upcoming-count">8</p>
+            </div>
+
+            <div class="statistics-card">
+                <h3>Today's Appointments</h3>
+                <p class="statistics-number" id="today-count">5</p>
+            </div>
+
+            <div class="statistics-card">
+                <h3>Completed Appointments</h3>
+                <p class="statistics-number" id="completed-count">95</p>
+            </div>
+        </section>
+
+        <section class="upcoming-appointments-section">
+            <div class="section-header">
+                <div>
+                    <h2>Upcoming Appointments</h2>
+                    <p>Manage your upcoming patient visits.</p>
+                </div>
+
+            </div>
+
+            <!-- Upcoming Appointments table -->
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Patient Name</th>
+                            <th>Phone Number</th>
+                            <th>Appointment Date</th>
+                            <th>Appointment Time</th>
+                            <th>Type of Examination</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="upcoming-appointments-body">
+                        <tr>
+                            <td>Youssef Ashraf</td>
+                            <td>01276872464</td>
+                            <td>08-12-2026</td>
+                            <td>10:00 AM</td>
+                            <td>General Checkup</td>
+                            <td>Waiting</td>
+                            <td>
+                                <button type="button" class="action-btn edit-btn">Edit</button>
+                                <button type="button" class="action-btn delete-btn">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Mahmoud Khaled</td>
+                            <td>01234567890</td>
+                            <td>08-12-2026</td>
+                            <td>10:50 AM</td>
+                            <td>General Checkup</td>
+                            <td>Upcoming</td>
+                            <td>
+                                <button type="button" class="action-btn edit-btn">Edit</button>
+                                <button type="button" class="action-btn delete-btn">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Makram</td>
+                            <td>01123548532</td>
+                            <td>09-12-2026</td>
+                            <td>10:30 AM</td>
+                            <td>Consultation</td>
+                            <td>Upcoming</td>
+                            <td>
+                                <button type="button" class="action-btn edit-btn">Edit</button>
+                                <button type="button" class="action-btn delete-btn">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Youssef Gamal</td>
+                            <td>01561489315</td>
+                            <td>10-12-2026</td>
+                            <td>12:00 PM</td>
+                            <td>Examination</td>
+                            <td>Upcoming</td>
+                            <td>
+                                <button type="button" class="action-btn edit-btn">Edit</button>
+                                <button type="button" class="action-btn delete-btn">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Marwan Hatem</td>
+                            <td>+901234567890</td>
+                            <td>10-12-2026</td>
+                            <td>11:00 AM</td>
+                            <td>Examination</td>
+                            <td>Upcoming</td>
+                            <td>
+                                <button type="button" class="action-btn edit-btn">Edit</button>
+                                <button type="button" class="action-btn delete-btn">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Kariiim</td>
+                            <td>01025415483</td>
+                            <td>10-12-2026</td>
+                            <td>11:40 AM</td>
+                            <td>Consultation</td>
+                            <td>Upcoming</td>
+                            <td>
+                                <button type="button" class="action-btn edit-btn">Edit</button>
+                                <button type="button" class="action-btn delete-btn">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Ziad Hassan</td>
+                            <td>01148651354</td>
+                            <td>12-12-2026</td>
+                            <td>02:00 PM</td>
+                            <td>Consultation</td>
+                            <td>Upcoming</td>
+                            <td>
+                                <button type="button" class="action-btn edit-btn">Edit</button>
+                                <button type="button" class="action-btn delete-btn">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Abdullah Ahmed</td>
+                            <td>010489342314</td>
+                            <td>12-12-2026</td>
+                            <td>04:00 PM</td>
+                            <td>General Checkup</td>
+                            <td>Upcoming</td>
+                            <td>
+                                <button type="button" class="action-btn edit-btn">Edit</button>
+                                <button type="button" class="action-btn delete-btn">Delete</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="previous-appointments-section">
+            <div class="section-header">
+                <div>
+                    <h2>Previous Appointments</h2>
+                    <p>Review your past patient visits.</p>
+                </div>
+            </div>
+
+            <!-- Previous Appointments table -->
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Patient Name</th>
+                            <th>Phone Number</th>
+                            <th>Appointment Date</th>
+                            <th>Appointment Time</th>
+                            <th>Type of Examination</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="previous-appointments-body">
+                        <tr>
+                            <td>Youssef Ashraf</td>
+                            <td>01276872464</td>
+                            <td>08-12-2026</td>
+                            <td>10:00 AM</td>
+                            <td>General Checkup</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td>Mahmoud Khaled</td>
+                            <td>01234567890</td>
+                            <td>08-12-2026</td>
+                            <td>10:50 AM</td>
+                            <td>General Checkup</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td>Makram</td>
+                            <td>01123548532</td>
+                            <td>09-12-2026</td>
+                            <td>10:30 AM</td>
+                            <td>Consultation</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td>Youssef Gamal</td>
+                            <td>01561489315</td>
+                            <td>10-12-2026</td>
+                            <td>12:00 PM</td>
+                            <td>Examination</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td>Marwan Hatem</td>
+                            <td>+901234567890</td>
+                            <td>10-12-2026</td>
+                            <td>11:00 AM</td>
+                            <td>Examination</td>
+                            <td><span class="status cancelled">Cancelled</span></td>
+                        </tr>
+                        <tr>
+                            <td>Kariiim</td>
+                            <td>01025415483</td>
+                            <td>10-12-2026</td>
+                            <td>11:40 AM</td>
+                            <td>Consultation</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td>Ziad Hassan</td>
+                            <td>01148651354</td>
+                            <td>12-12-2026</td>
+                            <td>02:00 PM</td>
+                            <td>Consultation</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td>Abdullah Ahmed</td>
+                            <td>010489342314</td>
+                            <td>12-12-2026</td>
+                            <td>04:00 PM</td>
+                            <td>General Checkup</td>
+                            <td><span class="status cancelled">Cancelled</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Doctor's daily schedule -->
+        <section class="daily-schedule-section">
+            <div class="section-header">
+                <div>
+                    <h2>Daily Schedule</h2>
+                    <p>Your appointments for today.</p>
+                </div>
+            </div>
+            <div id="daily-schedule-list">
+                <div class="schedule-item">
+                    <div class="schedule-time">09:00 AM</div>
+
+                    <div class="schedule-details">
+                        <h4>Youssef Ashraf</h4>
+                        <p>General Checkup</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">09:00 AM</div>
+
+                    <div class="schedule-details">
+                        <h4>Mahmoud Khaled</h4>
+                        <p>General Checkup</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prescription Section -->
+        <section class="prescription-section">
+            <div class="section-header">
+                <div>
+                    <h2>Write a Prescription</h2>
+                    <p>Create a medical prescription for your patient.</p>
+                </div>
+            </div>
+
+            <form id="prescription-form">
+                <div class="form-item">
+                    <label for="prescription-patient">Patient Name</label>
+                    <input type="text" id="prescription-patient" required>
+                </div>
+
+                <div class="form-item">
+                    <label for="diagnosis">Diagnosis</label>
+                    <input type="text" id="diagnosis">
+                </div>
+
+                <div id="medications-container">
+                    <div class="medication-item">
+                        <h3>Medication 1</h3>
+
+                        <div class="form-item">
+                            <label>Medicine Name</label>
+                            <input type="text" class="medicine-name" required>
+                        </div>
+
+                        <div class="form-item">
+                            <label>Dosage</label>
+                            <input type="text" class="medicine-dosage" placeholder="e.g. 500 mg" required>
+                        </div>
+
+                        <div class="form-item">
+                            <label>Frequency</label>
+                            <input type="text" class="medicine-frequency" placeholder="e.g. Twice daily">
+                        </div>
+
+                        <div class="form-item">
+                            <label>Duration</label>
+                            <input type="text" class="medicine-duration" placeholder="e.g. 5 days">
+                        </div>
+
+                        <div class="form-item">
+                            <label>Instructions</label>
+                            <input type="text" class="medicine-instructions" placeholder="e.g. After breakfast">
+                        </div>
+                    </div>
+
+                </div>
+
+                <button type="button" id="add-medication-btn">+ Add Another Medicine</button>
+
+                <div class="form-item">
+                    <label for="prescription-notes">Additional Notes</label>
+                    <textarea id="prescription-notes" rows="4"></textarea>
+                </div>
+
+                <button type="submit">Save Prescription</button>
+            </form>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <!-- I will take it from Mahmoud -->
+    </footer>
+</body>
+</html>

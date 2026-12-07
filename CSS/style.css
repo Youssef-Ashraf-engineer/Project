@@ -1,0 +1,483 @@
+:root{
+    --main-color : #6D7AE0  ;
+    --bgc-color : #F9FAFF  ;
+    --second-color : #C5D3F6  ;
+    --txt-color : #493B8C  ;
+    --white-color: #FFFFFF;
+    --border-color: #E6E8F5;
+    --muted-color: #777C91;
+    --success-color: #2E9D72;
+    --danger-color: #D95767;
+    --warning-color: #E5A43B;
+    --shadow: 0 4px 20px rgba(73, 59, 140, 0.07);
+    --border-radius: 12px;
+}
+*{  
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    min-width: 350px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    color: var(--txt-color);
+    background-color: var(--bgc-color);
+    line-height: 1.6;
+}
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+button {
+    cursor: pointer;
+    border: none;
+}
+textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    background-color: var(--white-color);
+    color: var(--txt-color);
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--main-color);
+    box-shadow: 0 0 0 3px rgba(109, 122, 224, 0.12);
+}
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 500;
+}
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: var(--border-radius);
+}
+/* The most important styles */
+.page-container {
+    width: 95%;
+    max-width: 1400px;
+    margin: 30px auto;
+}
+.doctor-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+.doctor-header h1 {
+    color: var(--txt-color);
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+.subtitle {
+    color: var(--muted-color);
+    font-size: 16px;
+    margin-top: 5px;
+}
+.current-date {
+    color: var(--main-color);
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+.statistics-section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+.statistics-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+.statistics-number {
+    color: var(--txt-color);
+    font-size: 30px;
+    font-weight: 700;
+}
+/* All sections styles */
+.upcoming-appointments-section,
+.previous-appointments-section,
+.daily-schedule-section,
+.prescription-section {
+    background-color: var(--white-color);
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
+}
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.section-header h2 {
+    color: var(--txt-color);
+    font-size: 22px;
+    font-weight: 700;
+}
+.section-header p {
+    color: var(--muted-color);
+    font-size: 14px;
+    margin-top: 5px;
+}
+/*All Buttons styles */
+button[type="submit"],
+#add-medication-btn {
+    background-color: var(--main-color);
+    color: var(--white-color);
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+button[type="submit"]:hover,
+#add-medication-btn:hover {
+    background-color: var(--txt-color);
+    transform: translateY(-1px);
+}
+
+/* Forms */
+#appointment-form,
+#prescription-form {
+    background-color: var(--bgc-color);
+    padding: 22px;
+    border-radius: var(--border-radius);
+    margin-bottom: 25px;
+    border: 1px solid var(--border-color);
+}
+#appointment-form h3,
+#prescription-form h3 {
+    margin-bottom: 20px;
+}
+.form-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+.form-item label {
+    font-size: 15px;
+    font-weight: 600;
+}
+.form-item input,
+.form-item select,
+.form-item textarea,
+#schedule-date {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--white-color);
+    color: var(--txt-color);
+    font-size: 13px;
+    transition: border-color 0.3s ease;
+}
+.form-item input:focus,
+.form-item select:focus,
+.form-item textarea:focus,
+#schedule-date:focus {
+    border-color: var(--main-color);
+}
+/* Tables styles */
+table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    text-align: left;
+}
+thead {
+    background-color: #F1F2FC;
+}
+th,
+td {
+    padding: 15px 12px;
+    font-size: 12px;
+    border-bottom: 1px solid var(--border-color);
+    white-space: nowrap;
+}
+th {
+    font-weight: 600;
+    color: var(--txt-color);
+}
+td {
+    color: #62657A;
+}
+tbody tr:last-child td {
+    border-bottom: none;
+}
+tbody tr:hover {
+    background-color: #FAFAFF;
+}
+.status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+.status.upcoming {
+    background-color: #EEF0FF;
+    color: var(--main-color);
+}
+.status.completed {
+    background-color: #E8F7F0;
+    color: var(--success-color);
+}
+.status.cancelled {
+    background-color: #FCEBED;
+    color: var(--danger-color);
+}
+.action-btn {
+    padding: 6px 9px;
+    margin: 2px;
+    border-radius: 6px;
+    font-size: 11px;
+}
+.edit-btn {
+    background-color: #EEF0FF;
+    color: var(--main-color);
+}
+.delete-btn {
+    background-color: #FCEBED;
+    color: var(--danger-color);
+}
+.empty-message {
+    text-align: center;
+    color: var(--muted-color);
+    padding: 25px;
+}
+/*Daily Schedule styles */
+#daily-schedule-list{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.schedule-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    border-left: 4px solid var(--main-color);
+    background-color: var(--bgc-color);
+    border-radius: 8px;
+}
+.schedule-time {
+    font-size: 13px;
+    font-weight: 600;
+    min-width: 90px;
+}
+.schedule-details h4 {
+    font-size: 14px;
+}
+.schedule-details p {
+    font-size: 12px;
+    color: var(--muted-color);
+}
+/* prescription styles */
+.medication-item {
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.medication-item h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+#add-medication-btn {
+    margin-bottom: 20px;
+}
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    background-color: var(--white-color);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+}
+.navbar-logo {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--txt-color);
+}
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.navbar-link {
+    text-decoration: none;
+    color: var(--muted-color);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 9px 16px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+.navbar-link:hover,
+.navbar-link.active {
+    background-color: var(--main-color);
+    color: var(--white-color);
+}
+/* Responsive */
+@media (max-width: 992px) {
+    .statistics-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .page-container {
+        width: 92%;
+    }
+    .prescriptions-list {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 600px) {
+    .page-container {
+        width: 94%;
+        margin: 22px auto;
+    }
+    .doctor-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    .doctor-header h1 {
+        font-size: 25px;
+    }
+    .subtitle {
+        font-size: 13px;
+    }
+    .statistics-section {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    .statistics-card {
+        padding: 18px;
+    }
+    .statistics-number {
+        font-size: 27px;
+    }
+    .upcoming-appointments-section,
+    .previous-appointments-section,
+    .daily-schedule-section,
+    .prescription-section{
+        padding: 17px;
+    }
+    .section-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .section-header h2 {
+        font-size: 19px;
+    }
+    .section-header button{
+        width: 100%;
+    }
+    .schedule-item {
+        align-items: flex-start;
+        gap: 12px;
+    }
+    .schedule-time {
+        min-width: 75px;
+    }
+    .prescriptions-list {
+        grid-template-columns: 1fr;
+    }
+    #add-medication-btn {
+        width: 100%;
+    }
+    
+}
+@media (max-width: 400px) {
+    .page-container {
+        width: 94%;
+        margin: 20px auto;
+    }
+    .doctor-header h1 {
+        font-size: 21px;
+    }
+    .subtitle {
+        font-size: 12px;
+    }
+    .upcoming-appointments-section,
+    .previous-appointments-section,
+    .daily-schedule-section,
+    .prescription-section {
+        padding: 12px;
+    }
+    .section-header h2 {
+        font-size: 17px;
+    }
+    .section-header p {
+        font-size: 11px;
+    }
+    .statistics-card {
+        padding: 18px;
+    }
+    .statistics-number {
+        font-size: 24px;
+    }
+    .upcoming-appointments-section,
+    .previous-appointments-section,
+    .daily-schedule-section,
+    .prescription-section {
+        padding: 12px;
+    }
+    .section-header button,
+    #add-medication-btn {
+        width: 100%;
+    }
+    .form-container {
+        padding: 12px;
+    }
+    .schedule-item {
+        gap: 10px;
+        padding: 12px 8px;
+    }
+    .schedule-time {
+        min-width: 65px;
+        font-size: 11px;
+    }
+    .schedule-details h4 {
+        font-size: 12px;
+    }
+    .schedule-details p {
+        font-size: 11px;
+    }
+    th,
+    td {
+        padding: 11px 8px;
+        font-size: 11px;
+    }
+}

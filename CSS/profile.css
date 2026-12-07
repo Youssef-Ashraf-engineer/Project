@@ -1,0 +1,116 @@
+/* Profile Header */
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: var(--white-color);
+    padding: 30px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+.profile-photo-container {
+    width: 130px;
+    height: 130px;
+    flex-shrink: 0;
+}
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--second-color);
+}
+.profile-heading h1 {
+    font-size: 26px;
+    color: var(--txt-color);
+}
+.profile-heading p {
+    color: var(--main-color);
+    font-size: 15px;
+    margin-top: 5px;
+}
+.profile-label {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 5px 12px;
+    background-color: #EEF0FF;
+    color: var(--main-color);
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+/* Profile Information Sections */
+.profile-section {
+    background-color: var(--white-color);
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+.profile-section h2 {
+    font-size: 21px;
+    color: var(--txt-color);
+    margin-bottom: 22px;
+}
+.profile-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+.profile-info-item {
+    padding: 15px;
+    background-color: var(--bgc-color);
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+.profile-info-item h3 {
+    color: var(--muted-color);
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 7px;
+}
+.profile-info-item p {
+    color: var(--txt-color);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .profile-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 22px;
+    }
+    .profile-photo-container {
+        width: 110px;
+        height: 110px;
+    }
+    .profile-heading h1 {
+        font-size: 22px;
+    }
+    .profile-section {
+        padding: 18px;
+    }
+    .profile-info-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    .navbar {
+        padding: 15px 4%;
+    }
+    .navbar-logo {
+        font-size: 17px;
+    }
+    .navbar-links {
+        gap: 5px;
+    }
+    .navbar-link {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+}
